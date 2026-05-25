@@ -1,0 +1,2 @@
+# responsividad
+Ejemplo de responsividad
